@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>VideoHub Mini App</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <div class="brand">VideoHub</div>
+      <div class="sub">Telegram Mini App</div>
+    </div>
+    <button id="themeBtn" class="icon">☾</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <span class="pill">AUTHORIZED CONTENT</span>
+        <h1>Watch your videos.</h1>
+        <p>Fast access to your video library from Telegram.</p>
+      </div>
+    </section>
+
+    <div class="search">
+      <span>⌕</span>
+      <input id="search" placeholder="Search videos..." autocomplete="off">
+    </div>
+
+    <div class="chips" id="chips">
+      <button class="chip active" data-cat="All">All</button>
+      <button class="chip" data-cat="Movies">Movies</button>
+      <button class="chip" data-cat="Series">Series</button>
+      <button class="chip" data-cat="Anime">Anime</button>
+      <button class="chip" data-cat="Other">Other</button>
+    </div>
+
+    <div class="section-title">
+      <h2>Latest videos</h2>
+      <span id="count"></span>
+    </div>
+    <div id="grid" class="grid"></div>
+  </main>
+
+  <nav class="bottom">
+    <button class="nav active" data-nav="home">⌂<small>Home</small></button>
+    <button class="nav" data-nav="saved">♡<small>Saved</small></button>
+    <button class="nav" data-nav="profile">◉<small>Profile</small></button>
+  </nav>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <button id="close" class="close">×</button>
+      <img id="modalImg" class="modal-img" alt="">
+      <div class="modal-body">
+        <span id="modalCat" class="pill"></span>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDesc"></p>
+        <div class="actions">
+          <a id="tera" class="action primary" target="_blank" rel="noopener">▶ TeraBox</a>
+          <a id="disk" class="action" target="_blank" rel="noopener">☁ DiskWala</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
